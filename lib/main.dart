@@ -15,6 +15,9 @@ class Ground extends StatefulWidget {
 }
 
 class _GroundState extends State<Ground> {
+  int runs = 0;
+  int balls = 0;
+  
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -25,15 +28,46 @@ class _GroundState extends State<Ground> {
       ),
       body: SafeArea(
         child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Row(
+              mainAxisAlignment: MainAxisAlignment.spaceAround,
               children: [
-                Column(
-                  children: [
-                    Image.asset("assets/bat.jpg"),
+                  Flexible(
+                    child: Column(
+                      children: [
+                      Image.asset(
+                        "assets/bat.jpg",
+                        fit: BoxFit.contain,
+                      ),
+                    Text(
+                      "Runs",
+                      style: TextStyle(fontSize: 20),
+                    ),
+                    Text(
+                      "$runs",
+                      style: TextStyle(fontSize: 20),
+                    ),
                   ],
-                ),
-                Column(),
+                  ),
+                  ),
+                  Flexible(
+                    child: Column(
+                      children: [
+                      Image.asset("assets/ball.jpg",
+                      fit: BoxFit.contain, scale: 0.1),
+                      Text(
+                        "Balls",
+                        style: TextStyle(fontSize: 20),
+                      ),
+                      Text(
+                        "$balls",
+                        style: TextStyle(fontSize: 20),
+                      ),
+                      ],
+                    ),
+                  ),
+                  
                 Column(),
               ],
             ),
