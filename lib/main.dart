@@ -71,8 +71,24 @@ class _GroundState extends State<Ground> {
                 Column(),
               ],
             ),
-            Row(),
-            Row(),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Center(
+                  child: Text(
+                    balls == 6 ? "" : "Runs",
+                    style: TextStyle(fontSize: 20),
+                  ),
+                )
+              ],
+            ),
+            Row(
+              children: [
+                balls>0
+                ? ElevatedButton(onPressed: (){}, child: Text("Bat"))
+                : ElevatedButton(onPressed: (){}, child: Text("Reset"))
+              ],
+            ),
           ],
         ),
       ),
