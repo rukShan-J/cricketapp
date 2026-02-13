@@ -17,7 +17,32 @@ class Ground extends StatefulWidget {
 class _GroundState extends State<Ground> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold();
+    return Scaffold(
+      appBar: AppBar(
+        title: Text("Mini Cricket"),
+        centerTitle: true,
+        backgroundColor: Colors.black,
+      ),
+      body: SafeArea(
+        child: Column(
+          children: [
+            Row(
+              children: [
+                Column(
+                  children: [
+                    Image.asset("assets/bat.jpg"),
+                  ],
+                ),
+                Column(),
+                Column(),
+              ],
+            ),
+            Row(),
+            Row(),
+          ],
+        ),
+      ),
+    );
   }
 }
 
