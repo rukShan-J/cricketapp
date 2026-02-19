@@ -33,14 +33,17 @@ class _GroundState extends State<Ground> {
         centerTitle: true,
         backgroundColor: Colors.blue[900],
       ),
+
       body: SafeArea(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+
             Row(
               // mainAxisAlignment: MainAxisAlignment.spaceAround,
               mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
+
                 Flexible(
                   child: Column(
                     children: [
@@ -49,6 +52,9 @@ class _GroundState extends State<Ground> {
                         fit: BoxFit.contain,
                         height: 145,
                       ),
+
+                      SizedBox(height: 10),
+
                       Text(
                         "Runs",
                         style: TextStyle(fontSize: 20, color: Colors.white),
@@ -64,6 +70,7 @@ class _GroundState extends State<Ground> {
                     ],
                   ),
                 ),
+
                 Flexible(
                   child: Column(
                     children: [
@@ -73,6 +80,9 @@ class _GroundState extends State<Ground> {
                         // scale: 0.1,
                         height: 145,
                       ),
+
+                      SizedBox(height: 10),
+
                       Text(
                         "Balls",
                         style: TextStyle(fontSize: 20, color: Colors.white),
@@ -89,10 +99,11 @@ class _GroundState extends State<Ground> {
                   ),
                 ),
 
-                // Column(),
               ],
             ),
+
             SizedBox(height: 20),
+
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -109,11 +120,14 @@ class _GroundState extends State<Ground> {
                 ),
               ],
             ),
+
             SizedBox(height: 20),
+
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 balls > 0
+
                     ? ElevatedButton(
                       style: ElevatedButton.styleFrom(
                           backgroundColor: const Color.fromARGB(255, 7, 94, 165),
@@ -155,6 +169,7 @@ class _GroundState extends State<Ground> {
                           ),
                         ),
                       )
+                      
                     : ElevatedButton(
                         style: ElevatedButton.styleFrom(
                           backgroundColor: Colors.red,
@@ -178,8 +193,10 @@ class _GroundState extends State<Ground> {
                           ),
                         ),
                       ),
+
               ],
             ),
+
           ],
         ),
       ),
